@@ -1,0 +1,7 @@
+erDiagram
+  USERS ||--o{ ACCOUNTS : owns
+  USERS ||--o{ TRANSACTIONS : performs
+  ACCOUNTS ||--o{ TRANSACTIONS : contains
+  USERS { integer id PK string email UK string password_hash }
+  ACCOUNTS { integer id PK integer user_id FK string name string type integer initial_balance }
+  TRANSACTIONS { integer id PK integer user_id FK integer account_id FK string type integer amount string date }

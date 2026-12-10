@@ -1,0 +1,9 @@
+sequenceDiagram
+  participant F as Frontend
+  participant A as API
+  participant D as Banco
+  F->>A: POST /api/auth/login
+  A->>D: Buscar usuário por e-mail
+  D-->>A: Usuário e hash
+  A->>A: Comparar senha bcrypt
+  A-->>F: 200 JWT ou 401

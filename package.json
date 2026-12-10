@@ -1,0 +1,19 @@
+{
+  "name": "fintrack",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace backend",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspace backend",
+    "start": "npm run start --workspace backend",
+    "docs:pdf": "node scripts/generate-pdfs.mjs"
+  },
+  "devDependencies": {
+    "@types/supertest": "^7.2.1",
+    "pdfkit": "^0.21.0"
+  }
+}

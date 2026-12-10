@@ -1,0 +1,7 @@
+classDiagram
+  class User { id; name; email; passwordHash; role }
+  class Account { id; name; type; initialBalance }
+  class Transaction { id; type; amount; category; description; date }
+  User "1" --> "*" Account
+  User "1" --> "*" Transaction
+  Account "1" --> "*" Transaction
